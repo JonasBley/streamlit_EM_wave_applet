@@ -17,8 +17,9 @@ is no test-code fallback. The post-survey link sends `pid`, `journey`, `lang`, a
 `appletcomplete=1`. It does not force a fresh LimeSurvey session with `newtest=Y`.
 
 Opening the normal applet URL without a `pid` parameter starts standalone use.
-These visitors can complete the full tutorial with the Poincare sphere
-(Polarization 1), then keep exploring. They see neither study-participation
+These visitors are randomly assigned to one of the two conditions (`Polarization 1`
+or `Polarization 2`, preserved in the URL across refreshes), then can keep
+exploring. They see neither study-participation
 instructions nor a post-test link, and no participant code is generated.
 Refresh recovery also works in standalone use. Its checkpoint identity is
 separate from study codes, so switching between standalone use and a study link

@@ -67,6 +67,7 @@ class StudySessionTests(unittest.TestCase):
     def test_normal_link_completes_without_survey_button(self):
         app = self.app({})
         self.assertIsNone(app.session_state.study_code)
+        self.assertIn(app.session_state.assigned_journey, CONDITIONS)
         self.assertFalse(app.warning)
         self.assertFalse(any('participating in this study' in m.value for m in app.markdown))
         self.assertNotIn('pid', app.query_params)
@@ -74,7 +75,10 @@ class StudySessionTests(unittest.TestCase):
         for index in range(9):
             self.assertFalse(app.exception)
             self.assertEqual(app.session_state.current_step, index)
-            self.assertEqual(app.session_state.show_poincare, index >= 2)
+            self.assertEqual(
+                app.session_state.show_poincare,
+                app.session_state.assigned_journey == 'Polarization 1' and index >= 2,
+            )
             button(app, '✅ Show Solution').click().run()
             self.assertFalse(button(app, '👣 Next Step ➔').disabled)
             button(app, '👣 Next Step ➔').click().run()
@@ -117,7 +121,7 @@ class StudySessionTests(unittest.TestCase):
         self.assertIsNone(app.session_state.study_code)
         self.assertTrue(app.session_state.show_landing)
         self.assertEqual(app.session_state.current_step, 0)
-        self.assertEqual(app.session_state.assigned_journey, 'Polarization 1')
+        self.assertIn(app.session_state.assigned_journey, CONDITIONS)
         self.assertFalse(app.get('link_button'))
         button(app, '🚀 I understand, start the tutorial!').click().run()
         button(app, '✅ Show Solution').click().run()

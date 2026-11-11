@@ -3,11 +3,14 @@ for _pkg, _attr in (("pyarrow", "Table"), ("pandas", "Series")):
     if _pkg in sys.modules and not hasattr(sys.modules[_pkg], _attr):
         for _mod in [k for k in list(sys.modules) if k == _pkg or k.startswith(_pkg + ".")]:
             sys.modules.pop(_mod, None)
+import pyarrow
+import pandas
 import streamlit as st
 import streamlit.components.v1 as components
 import numpy as np
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
+import random
 import re
 import uuid
 from urllib.parse import urlencode
@@ -329,8 +332,13 @@ if "pid" in st.query_params and study_code is None:
 if "study_code" not in st.session_state or st.session_state.study_code != study_code:
     # Changing code or switching between study and standalone use starts fresh.
     st.session_state.clear()
-    # Standalone visitors get the full tutorial, including the Poincare sphere.
-    journey = condition_for_code(study_code) if study_code else "Polarization 1"
+    # Standalone visitors are randomly assigned to a condition (persisted in the URL on refresh).
+    url_journey = st.query_params.get("journey")
+    journey = (
+        condition_for_code(study_code)
+        if study_code
+        else (url_journey if url_journey in CONDITIONS else random.choice(list(CONDITIONS)))
+    )
     resume_token = st.query_params.get("resume", "")
     restored = decode_resume(resume_token, study_code or STANDALONE_RESUME_KEY, journey)
     st.session_state.update(step_setup(journey, 0))
