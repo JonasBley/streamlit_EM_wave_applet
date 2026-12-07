@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.4cm]{geometry}
+\emergencystretch=1.5em
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{pdflscape}
+\usepackage{afterpage}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage{hyperref}
+
+\definecolor{linkblue}{HTML}{1F618D}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    citecolor=linkblue,
+    urlcolor=linkblue,
+    pdftitle={The Effect of Visualization on Mental Models of Polarization: Theoretical Framework},
+    pdfauthor={Jonas Bley, Judith Schmid, Fabian Hennig, Yonathan White, Malte Ubben, Avraham Merzel, and Philipp Bitzenbauer}
+}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+
+\title{\vspace{-1.0cm}\textbf{\Large The Effect of Visualization on Mental Models of Polarization}\\[0.35em]
+\large Theoretical Framework Section (Manuscript Draft)}
+
+\author{
+    Jonas Bley\textsuperscript{1},
+    Judith Schmid\textsuperscript{1},
+    Fabian Hennig\textsuperscript{1},
+    Yonathan White\textsuperscript{2},\\
+    Malte Ubben\textsuperscript{1},
+    Avraham Merzel\textsuperscript{2}, and
+    Philipp Bitzenbauer\textsuperscript{1}\\[0.5em]
+    \small\textsuperscript{1}Physics Education Research Group, Leipzig University, Germany\\
+    \small\textsuperscript{2}Hebrew University of Jerusalem, Israel\\
+    \small Preregistration: \url{https://osf.io/u6xk9}
+}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent Visualizations play a central role in physics learning, yet how additional visuo-spatial representations shape both learners' conceptual accuracy and underlying beliefs about models remains insufficiently understood. This document presents the standalone \emph{Theoretical Framework} section for our preregistered randomized intervention study on light polarization (\url{https://osf.io/u6xk9}). Synthesizing an extended epistemic model framework (distinguishing declarative expert alignment from procedural model competence and meta-cognitive fidelity beliefs) with an adapted cognitive processing architecture (integrating CTML, ITPC, DeFT, visuo-spatial working memory, representational competencies, spatial reasoning ability, and cognitive load), it derives the theoretical mechanisms and preregistered hypotheses governing how adding the interactive Poincar\'e sphere alongside Jones notation and a 3D spatial wave graph affects learners' mental models.
+\end{abstract}
+
+\vspace{0.3cm}
+\hrule
+\vspace{0.4cm}
+
+% Modular Theory Section (drop directly into full manuscript via \input{theory})
+\input{theory}
+
+\clearpage
+{\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\end{document}

@@ -1,0 +1,614 @@
+\begin{thebibliography}{80}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Acevedo~Nistal et~al.(2015)Acevedo~Nistal, Van~Dooren, and
+  Verschaffel]{acevedo2015representational}
+Ana Acevedo~Nistal, Wim Van~Dooren, and Lieven Verschaffel.
+\newblock Improving students' representational flexibility in linear-function
+  problems: An intervention study.
+\newblock \emph{Educational Psychology}, 35\penalty0 (8):\penalty0 941--964,
+  2015.
+\newblock \doi{10.1080/01443410.2014.926311}.
+
+\bibitem[Ainsworth(2006)]{ainsworth2006deft}
+Shaaron Ainsworth.
+\newblock {DeFT}: A conceptual framework for considering learning with multiple
+  representations.
+\newblock \emph{Learning and Instruction}, 16\penalty0 (3):\penalty0 183--198,
+  2006.
+\newblock \doi{10.1016/j.learninstruc.2006.03.001}.
+
+\bibitem[Ainsworth(2014)]{ainsworth2014multiple}
+Shaaron Ainsworth.
+\newblock The multiple representation principle in multimedia learning.
+\newblock In Richard~E. Mayer, editor, \emph{The Cambridge Handbook of
+  Multimedia Learning}, pages 464--486. Cambridge University Press, Cambridge,
+  2nd edition, 2014.
+\newblock \doi{10.1017/CBO9781139547369.024}.
+
+\bibitem[Anderson(1983)]{anderson1983architecture}
+John~R. Anderson.
+\newblock \emph{The Architecture of Cognition}.
+\newblock Harvard University Press, Cambridge, MA, 1983.
+
+\bibitem[Baddeley(2003)]{baddeley2003working}
+Alan~D. Baddeley.
+\newblock Working memory: Looking back and looking forward.
+\newblock \emph{Nature Reviews Neuroscience}, 4\penalty0 (10):\penalty0
+  829--839, 2003.
+\newblock \doi{10.1038/nrn1201}.
+
+\bibitem[Baddeley(2012)]{baddeley2012working}
+Alan~D. Baddeley.
+\newblock Working memory: Theories, models, and controversies.
+\newblock \emph{Annual Review of Psychology}, 63:\penalty0 1--29, 2012.
+\newblock \doi{10.1146/annurev-psych-120710-100422}.
+
+\bibitem[Barsalou(2008)]{barsalou2008grounded}
+Lawrence~W. Barsalou.
+\newblock Grounded cognition.
+\newblock \emph{Annual Review of Psychology}, 59:\penalty0 617--645, 2008.
+\newblock \doi{10.1146/annurev.psych.59.103006.093639}.
+
+\bibitem[Bitzenbauer and Ubben(2025)]{bitzenbauer2025structure}
+Philipp Bitzenbauer and Malte~S. Ubben.
+\newblock The structure of learners' perceptions of models (not only) in
+  quantum physics: Spotlight on {Fidelity of Gestalt} and {Functional
+  Fidelity}.
+\newblock \emph{EPJ Quantum Technology}, 12:\penalty0 16, 2025.
+\newblock \doi{10.1140/epjqt/s40507-025-00316-7}.
+
+\bibitem[Blazhenkova and Kozhevnikov(2009)]{blazhenkova2009object}
+Olesya Blazhenkova and Maria Kozhevnikov.
+\newblock The new object-spatial-verbal cognitive style model: Theory and
+  measurement.
+\newblock \emph{Applied Cognitive Psychology}, 23\penalty0 (5):\penalty0
+  638--663, 2009.
+\newblock \doi{10.1002/acp.1473}.
+
+\bibitem[Blum and Lei{\ss}(2007)]{blum2007modelling}
+Werner Blum and Dominik Lei{\ss}.
+\newblock How do students and teachers deal with modelling problems?
+\newblock In Christopher Haines, Peter Galbraith, Werner Blum, and Sanowar
+  Khan, editors, \emph{Mathematical Modelling: Education, Engineering and
+  Economics}, pages 222--231. Horwood, Chichester, 2007.
+
+\bibitem[Buckley et~al.(2018)Buckley, Seery, and Canty]{buckley2018heuristic}
+Jeffrey Buckley, Niall Seery, and Donal Canty.
+\newblock A heuristic framework of spatial ability: A review and synthesis of
+  spatial factor literature to support its translation into {STEM} education.
+\newblock \emph{Educational Psychology Review}, 30\penalty0 (3):\penalty0
+  947--972, 2018.
+\newblock \doi{10.1007/s10648-018-9432-z}.
+
+\bibitem[Castro-Alonso et~al.(2024)Castro-Alonso, Ayres, Zhang, de~Koning, and
+  Paas]{castroalonso2024embodied}
+Juan~C. Castro-Alonso, Paul Ayres, Shirong Zhang, Bj{\"o}rn~B. de~Koning, and
+  Fred Paas.
+\newblock Research avenues supporting embodied cognition in learning and
+  instruction.
+\newblock \emph{Educational Psychology Review}, 36:\penalty0 10, 2024.
+\newblock \doi{10.1007/s10648-024-09847-4}.
+
+\bibitem[Craik(1943)]{craik1943nature}
+Kenneth J.~W. Craik.
+\newblock \emph{The Nature of Explanation}.
+\newblock Cambridge University Press, Cambridge, 1943.
+
+\bibitem[de~Bruin et~al.(2020)de~Bruin, Roelle, Carpenter, and
+  Baars]{debruin2020synthesizing}
+Anique B.~H. de~Bruin, Julian Roelle, Shana~K. Carpenter, and Martine Baars.
+\newblock Synthesizing cognitive load and self-regulation theory: A framework
+  for effort monitoring and regulation.
+\newblock \emph{Educational Psychology Review}, 32\penalty0 (4):\penalty0
+  903--915, 2020.
+\newblock \doi{10.1007/s10648-020-09576-4}.
+
+\bibitem[Della~Sala et~al.(1999)Della~Sala, Gray, Baddeley, Allamano, and
+  Wilson]{dellasala1999pattern}
+Sergio Della~Sala, Colin Gray, Alan~D. Baddeley, Nadia Allamano, and Lindsey
+  Wilson.
+\newblock Pattern span: A tool for unwelding visuo-spatial memory.
+\newblock \emph{Neuropsychologia}, 37\penalty0 (10):\penalty0 1189--1199, 1999.
+\newblock \doi{10.1016/S0028-3932(98)00159-6}.
+
+\bibitem[DeLoache(2000)]{deloache2000dual}
+Judy~S. DeLoache.
+\newblock Dual representation and young children's use of scale models.
+\newblock \emph{Child Development}, 71\penalty0 (2):\penalty0 329--338, 2000.
+\newblock \doi{10.1111/1467-8624.00148}.
+
+\bibitem[diSessa and Sherin(2000)]{disessa2000meta}
+Andrea~A. diSessa and Bruce~L. Sherin.
+\newblock Meta-representation: An introduction.
+\newblock \emph{The Journal of Mathematical Behavior}, 19\penalty0
+  (4):\penalty0 385--398, 2000.
+\newblock \doi{10.1016/S0732-3123(01)00051-7}.
+
+\bibitem[Erlebach and Frank(2022)]{erlebach2022rolle}
+Ralf Erlebach and Carolin Frank.
+\newblock Rolle des {Vorwissens} beim {Lernen} mit externalen
+  {Repr{\"a}sentationen}: {Theoriegeleitete} {Ableitung} und systematisches
+  {Literaturreview}.
+\newblock \emph{Unterrichtswissenschaft}, 50:\penalty0 479--516, 2022.
+\newblock \doi{10.1007/s42010-022-00143-0}.
+
+\bibitem[Eschenhagen et~al.(2006)Eschenhagen, Kattmann, and
+  Rodi]{eschenhagen2006fachdidaktik}
+Dieter Eschenhagen, Ulrich Kattmann, and Dieter Rodi.
+\newblock \emph{Fachdidaktik Biologie}.
+\newblock Aulis Verlag, K{\"o}ln, 7th edition, 2006.
+
+\bibitem[Fiorella and Mayer(2022)]{fiorella2022metacognition}
+Logan Fiorella and Richard~E. Mayer.
+\newblock Metacognition in multimedia learning.
+\newblock In Richard~E. Mayer and Logan Fiorella, editors, \emph{The Cambridge
+  Handbook of Multimedia Learning}, pages 132--142. Cambridge University Press,
+  Cambridge, 3rd edition, 2022.
+\newblock \doi{10.1017/9781108894333.013}.
+
+\bibitem[Gagnier et~al.(2017)Gagnier, Atit, Ormand, and
+  Shipley]{gagnier2017comprehending}
+Kristin~Michod Gagnier, Kinnari Atit, Carol~J. Ormand, and Thomas~F. Shipley.
+\newblock Comprehending diagrams: Sketching to support spatial reasoning.
+\newblock \emph{Topics in Cognitive Science}, 9\penalty0 (4):\penalty0
+  883--901, 2017.
+\newblock \doi{10.1111/tops.12233}.
+
+\bibitem[Gentner(1983)]{gentner1983structure}
+Dedre Gentner.
+\newblock Structure-mapping: A theoretical framework for analogy.
+\newblock \emph{Cognitive Science}, 7\penalty0 (2):\penalty0 155--170, 1983.
+\newblock \doi{10.1207/s15516709cog0702_3}.
+
+\bibitem[Gibson(1969)]{gibson1969principles}
+Eleanor~J. Gibson.
+\newblock \emph{Principles of Perceptual Learning and Development}.
+\newblock Appleton-Century-Crofts, New York, 1969.
+
+\bibitem[Giere(2004)]{giere2004models}
+Ronald~N. Giere.
+\newblock How models are used to represent reality.
+\newblock \emph{Philosophy of Science}, 71\penalty0 (5):\penalty0 742--752,
+  2004.
+\newblock \doi{10.1086/425063}.
+
+\bibitem[Gilbert(1991)]{gilbert1991model}
+Steven~W. Gilbert.
+\newblock Model building and a definition of science.
+\newblock \emph{Journal of Research in Science Teaching}, 28\penalty0
+  (1):\penalty0 73--79, 1991.
+\newblock \doi{10.1002/tea.3660280107}.
+
+\bibitem[Gouvea and Passmore(2017)]{gouvea2017models}
+Julia Gouvea and Cynthia Passmore.
+\newblock `{Models} of' versus `{Models} for': Toward an agent-based conception
+  of modeling in the science classroom.
+\newblock \emph{Science \& Education}, 26\penalty0 (1--2):\penalty0 49--63,
+  2017.
+\newblock \doi{10.1007/s11191-017-9884-4}.
+
+\bibitem[Halford et~al.(1998)Halford, Wilson, and
+  Phillips]{halford1998processing}
+Graeme~S. Halford, William~H. Wilson, and Steven Phillips.
+\newblock Processing capacity defined by relational complexity: Implications
+  for comparative, developmental, and cognitive psychology.
+\newblock \emph{Behavioral and Brain Sciences}, 21\penalty0 (6):\penalty0
+  803--864, 1998.
+\newblock \doi{10.1017/S0140525X98001769}.
+
+\bibitem[Harris et~al.(2013)Harris, Hirsh-Pasek, and
+  Newcombe]{harris2013understanding}
+Justin Harris, Kathy Hirsh-Pasek, and Nora~S. Newcombe.
+\newblock Understanding spatial transformations: Similarities and differences
+  between mental rotation and mental folding.
+\newblock \emph{Cognitive Processing}, 14\penalty0 (2):\penalty0 105--115,
+  2013.
+\newblock \doi{10.1007/s10339-013-0544-6}.
+
+\bibitem[Hegarty(1992)]{hegarty1992mental}
+Mary Hegarty.
+\newblock Mental animation: Inferring motion from static displays of mechanical
+  systems.
+\newblock \emph{Journal of Experimental Psychology: Learning, Memory, and
+  Cognition}, 18\penalty0 (5):\penalty0 1084--1102, 1992.
+\newblock \doi{10.1037/0278-7393.18.5.1084}.
+
+\bibitem[Hegarty(2004)]{hegarty2004mechanical}
+Mary Hegarty.
+\newblock Mechanical reasoning by mental simulation.
+\newblock \emph{Trends in Cognitive Sciences}, 8\penalty0 (6):\penalty0
+  280--285, 2004.
+\newblock \doi{10.1016/j.tics.2004.04.001}.
+
+\bibitem[Hegarty and Waller(2004)]{hegarty2004dissociation}
+Mary Hegarty and David Waller.
+\newblock A dissociation between mental rotation and perspective-taking spatial
+  abilities.
+\newblock \emph{Intelligence}, 32\penalty0 (2):\penalty0 175--191, 2004.
+\newblock \doi{10.1016/j.intell.2003.12.001}.
+
+\bibitem[Hegarty and Waller(2005)]{hegarty2005individual}
+Mary Hegarty and David Waller.
+\newblock Individual differences in spatial abilities.
+\newblock In Priti Shah and Akira Miyake, editors, \emph{The Cambridge Handbook
+  of Visuospatial Thinking}, pages 121--169. Cambridge University Press,
+  Cambridge, 2005.
+\newblock \doi{10.1017/CBO9780511610448.005}.
+
+\bibitem[Hestenes(1987)]{hestenes1987toward}
+David Hestenes.
+\newblock Toward a modeling theory of physics instruction.
+\newblock \emph{American Journal of Physics}, 55\penalty0 (5):\penalty0
+  440--454, 1987.
+\newblock \doi{10.1119/1.15129}.
+
+\bibitem[Hestenes(1992)]{hestenes1992modeling}
+David Hestenes.
+\newblock Modeling games in the {Newtonian} world.
+\newblock \emph{American Journal of Physics}, 60\penalty0 (8):\penalty0
+  732--748, 1992.
+\newblock \doi{10.1119/1.17080}.
+
+\bibitem[H{\"o}ffler(2010)]{hoeffler2010spatial}
+Tim~N. H{\"o}ffler.
+\newblock Spatial ability: Its influence on learning with visualizations---a
+  meta-analytic review.
+\newblock \emph{Educational Psychology Review}, 22\penalty0 (3):\penalty0
+  245--269, 2010.
+\newblock \doi{10.1007/s10648-010-9126-7}.
+
+\bibitem[Homer and Plass(2010)]{homer2010expertise}
+Bruce~D. Homer and Jan~L. Plass.
+\newblock Expertise reversal for iconic representations in science
+  visualizations.
+\newblock \emph{Instructional Science}, 38\penalty0 (3):\penalty0 259--276,
+  2010.
+\newblock \doi{10.1007/s11251-009-9096-7}.
+
+\bibitem[Johnson-Laird(1983)]{johnsonlaird1983mental}
+Philip~N. Johnson-Laird.
+\newblock \emph{Mental Models: Towards a Cognitive Science of Language,
+  Inference, and Consciousness}.
+\newblock Harvard University Press, Cambridge, MA, 1983.
+
+\bibitem[Kellman and Massey(2013)]{kellman2013perceptual}
+Philip~J. Kellman and Christine~M. Massey.
+\newblock Perceptual learning, cognition, and expertise.
+\newblock In \emph{Psychology of Learning and Motivation}, volume~58, pages
+  117--165. Academic Press, 2013.
+\newblock \doi{10.1016/B978-0-12-407237-4.00004-9}.
+
+\bibitem[Khooshabeh and Hegarty(2010)]{khooshabeh2010inferring}
+Peter Khooshabeh and Mary Hegarty.
+\newblock Inferring cross-sections: When internal visualizations are more
+  important than properties of external visualizations.
+\newblock \emph{Human--Computer Interaction}, 25\penalty0 (2):\penalty0
+  119--147, 2010.
+\newblock \doi{10.1080/07370020903586704}.
+
+\bibitem[Kozhevnikov and Hegarty(2001)]{kozhevnikov2001dissociation}
+Maria Kozhevnikov and Mary Hegarty.
+\newblock A dissociation between object manipulation spatial ability and
+  spatial orientation ability.
+\newblock \emph{Memory \& Cognition}, 29\penalty0 (5):\penalty0 745--756, 2001.
+\newblock \doi{10.3758/BF03200477}.
+
+\bibitem[Kozhevnikov et~al.(2002)Kozhevnikov, Hegarty, and
+  Mayer]{kozhevnikov2002revising}
+Maria Kozhevnikov, Mary Hegarty, and Richard~E. Mayer.
+\newblock Revising the visualizer--verbalizer dimension: Evidence for two types
+  of visualizers.
+\newblock \emph{Cognition and Instruction}, 20\penalty0 (1):\penalty0 47--77,
+  2002.
+\newblock \doi{10.1207/S1532690XCI2001_3}.
+
+\bibitem[Kozhevnikov et~al.(2005)Kozhevnikov, Kosslyn, and
+  Shephard]{kozhevnikov2005spatial}
+Maria Kozhevnikov, Stephen Kosslyn, and Jennifer Shephard.
+\newblock Spatial versus object visualizers: A new characterization of visual
+  cognitive style.
+\newblock \emph{Memory \& Cognition}, 33\penalty0 (4):\penalty0 710--726, 2005.
+\newblock \doi{10.3758/BF03195337}.
+
+\bibitem[Krieglstein et~al.(2023)Krieglstein, Beege, Rey, Sanchez-Stockhammer,
+  and Schneider]{krieglstein2023cognitive}
+Felix Krieglstein, Maik Beege, G{\"u}nter~Daniel Rey, Christina
+  Sanchez-Stockhammer, and Sascha Schneider.
+\newblock Development and validation of a theory-based questionnaire to measure
+  different types of cognitive load.
+\newblock \emph{Educational Psychology Review}, 35\penalty0 (1):\penalty0 9,
+  2023.
+\newblock \doi{10.1007/s10648-023-09738-0}.
+
+\bibitem[Laumann et~al.(2026)Laumann, Schlummer, Heinicke, Heusler, and
+  Dutke]{laumann2026multimedia}
+Daniel Laumann, Paul Schlummer, Susanne Heinicke, Stefan Heusler, and Stephan
+  Dutke.
+\newblock Multimedia learning with multiple modalities beyond hearing and
+  sight.
+\newblock \emph{Frontiers in Psychology}, 17:\penalty0 1433994, 2026.
+\newblock \doi{10.3389/fpsyg.2026.1433994}.
+
+\bibitem[Leisner-Bodenthin(2006)]{leisner2006modellkompetenz}
+Antje Leisner-Bodenthin.
+\newblock Zur {Entwicklung} von {Modellkompetenz} im {Physikunterricht}.
+\newblock \emph{Zeitschrift f{\"u}r Didaktik der Naturwissenschaften (ZfDN)},
+  12:\penalty0 91--109, 2006.
+\newblock \doi{10.25656/01:31629}.
+
+\bibitem[Logie(1995)]{logie1995visuospatial}
+Robert~H. Logie.
+\newblock \emph{Visuo-Spatial Working Memory}.
+\newblock Psychology Press, Hove, 1995.
+
+\bibitem[Logie(2011)]{logie2011functional}
+Robert~H. Logie.
+\newblock The functional organization and capacity limits of working memory.
+\newblock \emph{Current Directions in Psychological Science}, 20\penalty0
+  (4):\penalty0 240--245, 2011.
+\newblock \doi{10.1177/0963721411415340}.
+
+\bibitem[Mayer(2022)]{mayer2022ctml}
+Richard~E. Mayer.
+\newblock Cognitive theory of multimedia learning.
+\newblock In Richard~E. Mayer and Logan Fiorella, editors, \emph{The Cambridge
+  Handbook of Multimedia Learning}, pages 57--72. Cambridge University Press,
+  Cambridge, 3rd edition, 2022.
+\newblock \doi{10.1017/9781108894333.008}.
+
+\bibitem[Meisert(2008)]{meisert2008modellwissen}
+Anke Meisert.
+\newblock Vom {Modellwissen} zum {Modellverst{\"a}ndnis} --- {Elemente} einer
+  umfassenden {Modellkompetenz} und deren {Fundierung} durch lernerseitige
+  {Kriterien} zur {Klassifikation} von {Modellen}.
+\newblock \emph{Zeitschrift f{\"u}r Didaktik der Naturwissenschaften (ZfDN)},
+  14:\penalty0 243--261, 2008.
+
+\bibitem[Milivojevic et~al.(2003)Milivojevic, Johnson, Hamm, and
+  Corballis]{milivojevic2003nonidentical}
+Branka Milivojevic, Blake~W. Johnson, Jeff~P. Hamm, and Michael~C. Corballis.
+\newblock Non-identical neural mechanisms for two types of mental
+  transformation: Event-related potentials during mental rotation and mental
+  paper folding.
+\newblock \emph{Neuropsychologia}, 41\penalty0 (10):\penalty0 1345--1356, 2003.
+\newblock \doi{10.1016/S0028-3932(03)00060-5}.
+
+\bibitem[Newcombe and Shipley(2015)]{newcombe2015thinking}
+Nora~S. Newcombe and Thomas~F. Shipley.
+\newblock Thinking about spatial thinking: New typology, new assessments.
+\newblock In John~S. Gero, editor, \emph{Studying Visual and Spatial Reasoning
+  for Design Creativity}, pages 179--192. Springer, Dordrecht, 2015.
+\newblock \doi{10.1007/978-94-017-9297-4_10}.
+
+\bibitem[Paas and Sweller(2012)]{paas2012evolutionary}
+Fred Paas and John Sweller.
+\newblock An evolutionary upgrade of cognitive load theory: Using the human
+  motor system and collaboration to support the learning of complex cognitive
+  tasks.
+\newblock \emph{Educational Psychology Review}, 24\penalty0 (1):\penalty0
+  27--45, 2012.
+\newblock \doi{10.1007/s10648-011-9179-2}.
+
+\bibitem[Rau(2017)]{rau2017conditions}
+Martina~A. Rau.
+\newblock Conditions for the effectiveness of multiple visual representations
+  in enhancing {STEM} learning.
+\newblock \emph{Educational Psychology Review}, 29\penalty0 (4):\penalty0
+  717--761, 2017.
+\newblock \doi{10.1007/s10648-016-9365-3}.
+
+\bibitem[Rexigel et~al.(2024)Rexigel, Kuhn, Becker, and
+  Malone]{rexigel2024more}
+Eva Rexigel, Jochen Kuhn, Sebastian Becker, and Sarah Malone.
+\newblock The more the better? {A} systematic review and meta-analysis of the
+  benefits of more than two external representations in {STEM} education.
+\newblock \emph{Educational Psychology Review}, 36\penalty0 (4):\penalty0 124,
+  2024.
+\newblock \doi{10.1007/s10648-024-09958-y}.
+
+\bibitem[Schnotz(2022)]{schnotz2022itpc}
+Wolfgang Schnotz.
+\newblock Integrated model of text and picture comprehension.
+\newblock In Richard~E. Mayer and Logan Fiorella, editors, \emph{The Cambridge
+  Handbook of Multimedia Learning}, pages 82--99. Cambridge University Press,
+  Cambridge, 3rd edition, 2022.
+\newblock \doi{10.1017/9781108894333.010}.
+
+\bibitem[Schnotz and Bannert(2003)]{schnotz2003construction}
+Wolfgang Schnotz and Maria Bannert.
+\newblock Construction and interference in learning from multiple
+  representation.
+\newblock \emph{Learning and Instruction}, 13\penalty0 (2):\penalty0 141--156,
+  2003.
+\newblock \doi{10.1016/S0959-4752(02)00017-8}.
+
+\bibitem[Schnotz and K{\"u}rschner(2007)]{schnotz2007reconsideration}
+Wolfgang Schnotz and Christian K{\"u}rschner.
+\newblock A reconsideration of cognitive load theory.
+\newblock \emph{Educational Psychology Review}, 19\penalty0 (4):\penalty0
+  469--508, 2007.
+\newblock \doi{10.1007/s10648-007-9053-4}.
+
+\bibitem[Seufert(2003)]{seufert2003supporting}
+Tina Seufert.
+\newblock Supporting coherence formation in learning from multiple
+  representations.
+\newblock \emph{Learning and Instruction}, 13\penalty0 (2):\penalty0 227--237,
+  2003.
+\newblock \doi{10.1016/S0959-4752(02)00022-1}.
+
+\bibitem[Sims and Hegarty(1997)]{sims1997mental}
+Valerie~K. Sims and Mary Hegarty.
+\newblock Mental animation in the visuospatial sketchpad: Evidence from
+  dual-task studies.
+\newblock \emph{Memory \& Cognition}, 25\penalty0 (3):\penalty0 321--332, 1997.
+\newblock \doi{10.3758/BF03211288}.
+
+\bibitem[Stachowiak(1973)]{stachowiak1973allgemeine}
+Herbert Stachowiak.
+\newblock \emph{Allgemeine Modelltheorie}.
+\newblock Springer, Wien, 1973.
+
+\bibitem[Stieff(2007)]{stieff2007mental}
+Mike Stieff.
+\newblock Mental rotation and diagrammatic reasoning in science.
+\newblock \emph{Learning and Instruction}, 17\penalty0 (2):\penalty0 219--234,
+  2007.
+\newblock \doi{10.1016/j.learninstruc.2007.01.012}.
+
+\bibitem[Sweller(2023)]{sweller2023development}
+John Sweller.
+\newblock The development of cognitive load theory: Replication crises and
+  incorporation of other theories can lead to theory expansion.
+\newblock \emph{Educational Psychology Review}, 35:\penalty0 95, 2023.
+\newblock \doi{10.1007/s10648-023-09817-2}.
+
+\bibitem[Sweller et~al.(2019)Sweller, van Merri{\"e}nboer, and
+  Paas]{sweller2019cognitive}
+John Sweller, Jeroen J.~G. van Merri{\"e}nboer, and Fred Paas.
+\newblock Cognitive architecture and instructional design: 20 years later.
+\newblock \emph{Educational Psychology Review}, 31\penalty0 (2):\penalty0
+  261--292, 2019.
+\newblock \doi{10.1007/s10648-019-09465-5}.
+
+\bibitem[Taylor et~al.(2023)Taylor, Burte, and Renshaw]{taylor2023connecting}
+Holly~A. Taylor, Heather Burte, and Kai~T. Renshaw.
+\newblock Connecting spatial thinking to {STEM} learning through
+  visualizations.
+\newblock \emph{Nature Reviews Psychology}, 2\penalty0 (10):\penalty0 637--653,
+  2023.
+\newblock \doi{10.1038/s44159-023-00224-6}.
+
+\bibitem[Terzer and Upmeier~zu Belzen(2007)]{terzer2007naturwissenschaftliche}
+Eva Terzer and Annette Upmeier~zu Belzen.
+\newblock Naturwissenschaftliche {Erkenntnisgewinnung} durch {Modelle}:
+  {Modellverst{\"a}ndnis} als {Grundlage} f{\"u}r {Modellkompetenz}.
+\newblock \emph{Berichte des Institutes f{\"u}r Didaktik der Biologie},
+  16:\penalty0 33--56, 2007.
+
+\bibitem[T{\'o}th et~al.(2024)T{\'o}th, Michelini, and
+  Bitzenbauer]{toth2024light}
+Krist{\'o}f T{\'o}th, Marisa Michelini, and Philipp Bitzenbauer.
+\newblock From light polarization to quantum physics: Supporting lower
+  secondary school students' transition from gestalt to functional thinking.
+\newblock \emph{Eurasia Journal of Mathematics, Science and Technology
+  Education}, 20\penalty0 (6):\penalty0 em2449, 2024.
+\newblock \doi{10.29333/ejmste/14587}.
+
+\bibitem[T{\'o}th et~al.(2025)T{\'o}th, Faleti{\v{c}}, Michelini, Pospiech,
+  Betti, Nicolini, Parmiggiani, Veith, and Bitzenbauer]{toth2025two}
+Krist{\'o}f T{\'o}th, Sergej Faleti{\v{c}}, Marisa Michelini, Gesche Pospiech,
+  Andrea Betti, Marco Nicolini, Marco Parmiggiani, Joaquin Veith, and Philipp
+  Bitzenbauer.
+\newblock Investigating the effect of two-state approaches on students'
+  understanding of quantum measurement: A quasiexperimental field study.
+\newblock \emph{Physical Review Physics Education Research}, 21\penalty0
+  (2):\penalty0 020142, 2025.
+\newblock \doi{10.1103/15rm-rlnj}.
+
+\bibitem[Tversky(2011)]{tversky2011visualizing}
+Barbara Tversky.
+\newblock Visualizing thought.
+\newblock \emph{Topics in Cognitive Science}, 3\penalty0 (3):\penalty0
+  499--535, 2011.
+\newblock \doi{10.1111/j.1756-8765.2010.01113.x}.
+
+\bibitem[Tversky(2019)]{tversky2019mind}
+Barbara Tversky.
+\newblock \emph{Mind in Motion: How Action Shapes Thought}.
+\newblock Basic Books, New York, 2019.
+
+\bibitem[Ubben and Bitzenbauer(2022)]{ubben2022two}
+Malte~S. Ubben and Philipp Bitzenbauer.
+\newblock Two cognitive dimensions of students' mental models in science:
+  {Fidelity of Gestalt} and {Functional Fidelity}.
+\newblock \emph{Education Sciences}, 12\penalty0 (3):\penalty0 163, 2022.
+\newblock \doi{10.3390/educsci12030163}.
+
+\bibitem[Ubben and Heusler(2021)]{ubben2021gestalt}
+Malte~S. Ubben and Stefan Heusler.
+\newblock Gestalt and functionality as independent dimensions of mental models
+  in science.
+\newblock \emph{Research in Science Education}, 51:\penalty0 1349--1363, 2021.
+\newblock \doi{10.1007/s11165-019-09892-y}.
+
+\bibitem[Uhden et~al.(2012)Uhden, Karam, Pietrocola, and
+  Pospiech]{uhden2012modelling}
+Olaf Uhden, Ricardo Karam, Maur{\'i}cio Pietrocola, and Gesche Pospiech.
+\newblock Modelling mathematical reasoning in physics education.
+\newblock \emph{Science \& Education}, 21\penalty0 (4):\penalty0 485--506,
+  2012.
+\newblock \doi{10.1007/s11191-011-9396-6}.
+
+\bibitem[Upmeier~zu Belzen and Kr{\"u}ger(2010)]{upmeier2010modellkompetenz}
+Annette Upmeier~zu Belzen and Dirk Kr{\"u}ger.
+\newblock Modellkompetenz im {Biologieunterricht}.
+\newblock \emph{Zeitschrift f{\"u}r Didaktik der Naturwissenschaften (ZfDN)},
+  16:\penalty0 41--57, 2010.
+
+\bibitem[Upmeier~zu Belzen et~al.(2019)Upmeier~zu Belzen, van Driel, and
+  Kr{\"u}ger]{upmeier2019introducing}
+Annette Upmeier~zu Belzen, Jan van Driel, and Dirk Kr{\"u}ger.
+\newblock Introducing a framework for modeling competence.
+\newblock In Annette Upmeier~zu Belzen, Dirk Kr{\"u}ger, and Jan van Driel,
+  editors, \emph{Towards a Competence-Based View on Models and Modeling in
+  Science Education}, pages 3--20. Springer, Cham, 2019.
+\newblock \doi{10.1007/978-3-030-30255-9_1}.
+
+\bibitem[Uttal and Cohen(2012)]{uttal2012spatial}
+David~H. Uttal and Cheryl~A. Cohen.
+\newblock Spatial thinking and {STEM} education: When, why, and how?
+\newblock In \emph{Psychology of Learning and Motivation}, volume~57, pages
+  147--181. Academic Press, 2012.
+\newblock \doi{10.1016/B978-0-12-394293-7.00004-2}.
+
+\bibitem[Uttal et~al.(2013)Uttal, Meadow, Tipton, Hand, Alden, Warren, and
+  Newcombe]{uttal2013malleability}
+David~H. Uttal, Nathaniel~G. Meadow, Elizabeth Tipton, Linda~L. Hand, Alison~R.
+  Alden, Christopher Warren, and Nora~S. Newcombe.
+\newblock The malleability of spatial skills: A meta-analysis of training
+  studies.
+\newblock \emph{Psychological Bulletin}, 139\penalty0 (2):\penalty0 352--402,
+  2013.
+\newblock \doi{10.1037/a0028446}.
+
+\bibitem[Wagemans et~al.(2012)Wagemans, Elder, Kubovy, Palmer, Peterson, Singh,
+  and von~der Heydt]{wagemans2012century}
+Johan Wagemans, James~H. Elder, Michael Kubovy, Stephen~E. Palmer, Mary~A.
+  Peterson, Manish Singh, and R{\"u}diger von~der Heydt.
+\newblock A century of {Gestalt} psychology in visual perception: {I}.
+  {Perceptual} grouping and figure--ground organization.
+\newblock \emph{Psychological Bulletin}, 138\penalty0 (6):\penalty0 1172--1217,
+  2012.
+\newblock \doi{10.1037/a0029333}.
+
+\bibitem[Wai et~al.(2009)Wai, Lubinski, and Benbow]{wai2009spatial}
+Jonathan Wai, David Lubinski, and Camilla~P. Benbow.
+\newblock Spatial ability for {STEM} domains: Aligning over 50 years of
+  cumulative psychological knowledge solidifies its importance.
+\newblock \emph{Journal of Educational Psychology}, 101\penalty0 (4):\penalty0
+  817--835, 2009.
+\newblock \doi{10.1037/a0016127}.
+
+\bibitem[Young et~al.(2025)Young, Kim, McKee, Doyle, Novack, Revelle, Gershon,
+  and Dworak]{young2025validation}
+Stephanie~Ruth Young, J.~Kim, K.~McKee, D.~R. Doyle, M.~A. Novack, William
+  Revelle, Richard Gershon, and Elizabeth~M. Dworak.
+\newblock Validation of {International Cognitive Ability Resource} ({ICAR})
+  implemented in {Mobile Toolbox} ({MTB}).
+\newblock \emph{Journal of Intelligence}, 13\penalty0 (12):\penalty0 154, 2025.
+\newblock \doi{10.3390/jintelligence13120154}.
+
+\bibitem[Zhao et~al.(2020)Zhao, Schnotz, Wagner, and Gaschler]{zhao2020texts}
+Fang Zhao, Wolfgang Schnotz, Inga Wagner, and Robert Gaschler.
+\newblock Texts and pictures serve different functions in conjoint mental model
+  construction and adaptation.
+\newblock \emph{Memory \& Cognition}, 48\penalty0 (1):\penalty0 69--82, 2020.
+\newblock \doi{10.3758/s13421-019-00962-0}.
+
+\end{thebibliography}
